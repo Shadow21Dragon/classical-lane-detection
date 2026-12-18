@@ -1,0 +1,8 @@
+services:
+  lane:
+    build: .
+    # Example: docker compose run lane video /data/road.mp4 -o /data/annotated.mp4
+    command: ["--help"]
+    volumes:
+      - ./examples:/data/examples:ro
+      - ./outputs:/data

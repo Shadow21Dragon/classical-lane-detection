@@ -1,0 +1,13 @@
+# Classical lane pipeline defaults (CLI flags override canny thresholds).
+blur_ksize: 5
+canny_low: 50
+canny_high: 150
+roi: [[0.05, 1.0], [0.95, 1.0], [0.58, 0.55], [0.42, 0.55]]
+hough_threshold: 30
+hough_min_line_length: 25
+hough_max_line_gap: 15
+min_abs_slope: 0.35
+smoothing_alpha: 0.25
+hold_frames: 8
+line_top_frac: 0.55
+line_bottom_frac: 0.98
